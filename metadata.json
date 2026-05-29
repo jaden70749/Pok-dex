@@ -1,0 +1,6 @@
+{
+  "name": "Pokédex",
+  "description": "A modern, interactive Pokédex using the public PokéAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
